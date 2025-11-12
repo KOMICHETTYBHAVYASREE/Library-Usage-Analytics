@@ -60,6 +60,3 @@ By analyzing borrowing data, it optimizes resources, uncovers patterns, and enha
 This system sets the foundation for **smart, data-driven libraries** that support academic success.  
 
 
-
-## ⭐ Show Your Support  
-If you like this project, please ⭐ the repo and share it with your peers!  
